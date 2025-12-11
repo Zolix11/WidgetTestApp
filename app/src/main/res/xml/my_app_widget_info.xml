@@ -1,0 +1,13 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:configure="com.example.widgettestapp.widget.config.EmojiWidgetConfigActivity"
+    android:minWidth="294dp"
+    android:minHeight="117dp"
+    android:minResizeWidth="130dp"
+    android:minResizeHeight="117dp"
+    android:resizeMode="horizontal"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:updatePeriodMillis="3600000"
+    android:initialLayout="@layout/glance_default_loading_layout"
+    android:widgetCategory="home_screen"
+    android:widgetFeatures="reconfigurable|configuration_optional"/>
